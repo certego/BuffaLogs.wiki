@@ -3,6 +3,6 @@ Welcome to BuffaLogs, an Open Source Project
 
 For further information: 
 * [1. About](https://github.com/certego/BuffaLogs/wiki/1.-About)
-* [2. Data upload and Settings](https://github.com/certego/BuffaLogs/wiki/2.-Configurations)
+* [2. Configurations](https://github.com/certego/BuffaLogs/wiki/2.-Configurations)
 * [3. Example](https://github.com/certego/BuffaLogs/wiki/2.-Example)
 * [4. Architecture](https://github.com/certego/BuffaLogs/wiki/3.-Architecture)
