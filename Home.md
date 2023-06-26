@@ -6,3 +6,4 @@ For further information:
 * [2. Configurations](https://github.com/certego/BuffaLogs/wiki/2.-Configurations)
 * [3. Example](https://github.com/certego/BuffaLogs/wiki/2.-Example)
 * [4. Architecture](https://github.com/certego/BuffaLogs/wiki/3.-Architecture)
+* [5. REST APIs]()
