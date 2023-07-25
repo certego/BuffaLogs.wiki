@@ -4,6 +4,6 @@ Welcome to BuffaLogs, an Open Source Project
 For further information: 
 * [1. About](https://github.com/certego/BuffaLogs/wiki/1.-About)
 * [2. Configurations](https://github.com/certego/BuffaLogs/wiki/2.-Configurations)
-* [3. Example](https://github.com/certego/BuffaLogs/wiki/2.-Example)
+* [3. Example](https://github.com/certego/BuffaLogs/wiki/3.-Example)
 * [4. Architecture](https://github.com/certego/BuffaLogs/wiki/4.-Architecture)
 * [5. REST APIs](https://github.com/certego/BuffaLogs/wiki/5.-REST-APIs)
