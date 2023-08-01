@@ -7,3 +7,4 @@ For further information:
 * [3. Example](https://github.com/certego/BuffaLogs/wiki/3.-Example)
 * [4. Architecture](https://github.com/certego/BuffaLogs/wiki/4.-Architecture)
 * [5. REST APIs](https://github.com/certego/BuffaLogs/wiki/5.-REST-APIs)
+* [6. Troubleshooting](https://github.com/certego/BuffaLogs/wiki/6.-Troubleshooting)
